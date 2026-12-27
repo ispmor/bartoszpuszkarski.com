@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research: Bartosz Puszkarski</title>
+<meta name="description" content="How much of a clinical ECG survives in a smartwatch recording? An open dataset, five publications and a PhD on wearable ECG.">
+<link rel="canonical" href="https://bartoszpuszkarski.com/research.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bartosz Puszkarski">
+<meta property="og:title" content="Research: Bartosz Puszkarski">
+<meta property="og:description" content="How much of a clinical ECG survives in a smartwatch recording? An open dataset, five publications and a PhD on wearable ECG.">
+<meta property="og:url" content="https://bartoszpuszkarski.com/research.html">
+<meta property="og:image" content="https://bartoszpuszkarski.com/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Can you trust this signal? Bartosz Puszkarski, wearable ECG and data platforms.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="name" href="index.html">Bartosz Puszkarski</a>
+    <ul>
+      <li><a href="research.html" aria-current="page">Research</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+  <div class="wrap hero inner">
+    <h1>How much can one lead tell us?</h1>
+    <div>
+      <p class="lead">A hospital ECG records the heart from twelve angles. A smartwatch records one. My PhD at Warsaw University of Technology asks how much of the clinical picture survives, and how neural networks and state space models can read it in near real time.</p>
+      <p>I work on it with Marcin Iwanowski, my supervisor, and Krzysztof Hryniów, my assistant supervisor.</p>
+    </div>
+  </div>
+  <div class="sheet strip" data-both><svg role="img" aria-label="The same heartbeats recorded by a clinical ECG, lead I, and by a smartwatch, drawn on top of each other"></svg></div>
+  <div class="wrap source" style="padding-top:18px"><p class="small">The same heartbeats, recorded twice: clinical lead I in black, the smartwatch in blue. One healthy volunteer at rest, from the dataset below, filtered for display.</p></div>
+</header>
+<main id="main">
+<section class="wrap" id="dataset">
+  <div class="split">
+    <div>
+      <h2>The dataset: a watch and a clinical ECG, at the same time</h2>
+      <p class="lead" style="margin-top:22px">We recorded healthy volunteers with a smartwatch and a 12-lead clinical ECG together, before and after exercise. The data is open, so go ahead and measure the difference yourself.</p>
+      <p class="buttons"><a class="button" href="https://doi.org/10.13026/b402-y671">Get the data on PhysioNet</a></p>
+    </div>
+    <div>
+      <table>
+        <tr><th scope="row">People</th><td>32 healthy adults, aged 19 to 30</td></tr>
+        <tr><th scope="row">Smartwatch</th><td>647 single-lead ECGs of 30 seconds, Garmin Venu 3, 128 Hz</td></tr>
+        <tr><th scope="row">Clinical reference</th><td>64 continuous 12-lead recordings of 8 to 10 minutes, 500 Hz</td></tr>
+        <tr><th scope="row">Matched in time</th><td>601 windows flagged as reliably aligned</td></tr>
+        <tr><th scope="row">Licence</th><td>CC BY 4.0</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="pair">
+    <div>
+      <h3>Good for</h3>
+      <p>Comparing a watch with clinical lead I, testing algorithms on wearable signals, and benchmarking signal quality and time alignment.</p>
+    </div>
+    <div>
+      <h3>Not enough for</h3>
+      <p>Clinical claims. Everyone recorded was young and healthy, and the watch's own rhythm labels are not a clinical diagnosis. If you train a model, split the data by person, not by recording.</p>
+    </div>
+  </div>
+  <p class="small">Authors: Bartosz Puszkarski, Izabela Ghafour, Monika Petelczyc, Krzysztof Hryniów, Teodor Buchner, Marcin Iwanowski.</p>
+</section>
+<section class="wrap" id="publications">
+  <h2>Publications</h2>
+  <ul class="papers">
+    <li>
+      <time datetime="2026">2026</time>
+      <div>
+        <h3><a href="https://doi.org/10.1088/1361-6579/ae8b71">Automated analysis of wearable ECG: machine learning methods, preprocessing pipelines, and benchmark datasets</a></h3>
+        <p>A review of the field, including 18 datasets. The data a model is tested on predicts its reported score more consistently than the choice of model does.</p>
+        <p class="where">Physiological Measurement</p>
+      </div>
+    </li>
+    <li>
+      <time datetime="2025">2025</time>
+      <div>
+        <h3><a href="https://doi.org/10.22489/cinc.2025.035">Novel N-BEATS architecture for classification of Chagas disease</a></h3>
+        <p>We tested a new architecture for spotting signs of Chagas disease in 12-lead ECGs. Two more familiar networks scored higher, and we reported that too.</p>
+        <p class="where">Computing in Cardiology, with K. Hryniów and M. Iwanowski</p>
+      </div>
+    </li>
+    <li>
+      <time datetime="2025">2025</time>
+      <div>
+        <h3><a href="https://doi.org/10.3390/app15158765">The multi-branch deep-learning-based approach to heart dysfunction classification</a></h3>
+        <p>Giving a network several versions of the same ECG worked better than giving it one.</p>
+        <p class="where">Applied Sciences, with K. Hryniów and M. Iwanowski</p>
+      </div>
+    </li>
+    <li>
+      <time datetime="2022">2022</time>
+      <div>
+        <h3><a href="https://doi.org/10.1088/1361-6579/ac6e55">Comparison of N-BEATS and recurrent neural networks for heart dysfunction classification</a></h3>
+        <p>The most accurate network was not the fastest. With only two leads, the much faster one came close.</p>
+        <p class="where">Physiological Measurement, with K. Hryniów and G. Sarwas</p>
+      </div>
+    </li>
+    <li>
+      <time datetime="2021">2021</time>
+      <div>
+        <h3><a href="https://doi.org/10.23919/CinC53138.2021.9662740">N-BEATS for heart dysfunction classification</a></h3>
+        <p>Can a network built for forecasting recognise heart problems? It was less accurate than the usual choice, but far quicker, which matters on a small device.</p>
+        <p class="where">Computing in Cardiology, with K. Hryniów and G. Sarwas</p>
+      </div>
+    </li>
+  </ul>
+  <p><a href="https://scholar.google.com/citations?user=IoS6dfQAAAAJ">Google Scholar</a> and <a href="https://orcid.org/0000-0002-5032-8325">ORCID</a></p>
+</section>
+</main>
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>Working with sensor data too?</h2>
+    <p class="lead">Let's talk! Try the dataset, tell me where it falls short, or just compare notes. I like hearing from people who have to decide whether a signal is good enough.</p>
+    <p><a class="button" href="mailto:hello@bartoszpuszkarski.com">Say hello</a></p>
+    <div class="foot">
+      <ul>
+        <li><a href="mailto:hello@bartoszpuszkarski.com">hello@bartoszpuszkarski.com</a></li>
+        <li><a href="https://www.linkedin.com/in/bartosz-puszkarski">LinkedIn</a></li>
+        <li><a href="https://github.com/ispmor">GitHub</a></li>
+      </ul>
+      <p>The research on this site is not medical advice, and nothing here is a medical device.</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/ecg-data.js"></script>
+<script src="ecg.js"></script>
+</body>
+</html>

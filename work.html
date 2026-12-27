@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Work: Bartosz Puszkarski</title>
+<meta name="description" content="Three stories about judging imperfect data from real devices: a smartwatch ECG, a car fleet and a photo of a blood test.">
+<link rel="canonical" href="https://bartoszpuszkarski.com/work.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bartosz Puszkarski">
+<meta property="og:title" content="Work: Bartosz Puszkarski">
+<meta property="og:description" content="Three stories about judging imperfect data from real devices: a smartwatch ECG, a car fleet and a photo of a blood test.">
+<meta property="og:url" content="https://bartoszpuszkarski.com/work.html">
+<meta property="og:image" content="https://bartoszpuszkarski.com/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Can you trust this signal? Bartosz Puszkarski, wearable ECG and data platforms.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="name" href="index.html">Bartosz Puszkarski</a>
+    <ul>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="work.html" aria-current="page">Work</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+  <div class="wrap hero inner">
+    <h1>Signals from real devices</h1>
+    <p class="lead">A watch on a wrist and a car on a road have more in common than you might think. Both send imperfect data, and someone has to decide what it's worth. Here are three times that someone was me.</p>
+  </div>
+  <div class="sheet strip"><svg role="img" aria-label="A smartwatch ECG recording"></svg></div>
+</header>
+<main id="main">
+<section class="wrap">
+  <article class="story">
+    <h2>Two devices, one heartbeat</h2>
+    <div>
+      <h3>The question</h3>
+      <p>How close does a smartwatch ECG come to a clinical one?</p>
+      <h3>What we did</h3>
+      <p>We recorded 32 people on both devices at once, at rest and after exercise. Then we aligned the recordings in time, flagged the windows where the match was reliable, and published everything.</p>
+      <p><a href="research.html#dataset">See the dataset</a></p>
+    </div>
+    <div class="took">
+      <h3>What I took from it</h3>
+      <p>Plan the reference measurement first. Without something to compare against, you can describe a signal, but you can't say whether it is right.</p>
+    </div>
+  </article>
+  <article class="story">
+    <h2>Device data at scale</h2>
+    <div>
+      <h3>The question</h3>
+      <p>How do you keep data usable when it arrives by the terabyte?</p>
+      <h3>What I do</h3>
+      <p>I build and lead work on the data lake and pipelines for a German sports car manufacturer, using Apache Iceberg, Spark and Airflow.</p>
+    </div>
+    <div class="took">
+      <h3>What I took from it</h3>
+      <p>Decide early how you will notice missing, late or changed data, because at scale nobody spots it by eye.</p>
+    </div>
+  </article>
+  <article class="story">
+    <h2>Reading a photo of a blood test</h2>
+    <div>
+      <h3>The question</h3>
+      <p>Can software read blood test results from a photo?</p>
+      <h3>What I did</h3>
+      <p>I designed and built a web app that uses AI to read photos and scans of blood test results and turn them into a written report. I delivered it to a private client.</p>
+    </div>
+    <div class="took">
+      <h3>What I took from it</h3>
+      <p>Check the reading before you explain the result. One misread number can change the whole report.</p>
+    </div>
+  </article>
+  <div class="story">
+    <div>
+      <h2 style="margin-bottom:14px">Tools I use most</h2>
+      <p>Python, Spark, SQL, PyTorch, Kafka, Iceberg, Impala, AWS and Docker.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>Working with sensor data too?</h2>
+    <p class="lead">Let's talk! Try the dataset, tell me where it falls short, or just compare notes. I like hearing from people who have to decide whether a signal is good enough.</p>
+    <p><a class="button" href="mailto:hello@bartoszpuszkarski.com">Say hello</a></p>
+    <div class="foot">
+      <ul>
+        <li><a href="mailto:hello@bartoszpuszkarski.com">hello@bartoszpuszkarski.com</a></li>
+        <li><a href="https://www.linkedin.com/in/bartosz-puszkarski">LinkedIn</a></li>
+        <li><a href="https://github.com/ispmor">GitHub</a></li>
+      </ul>
+      <p>The research on this site is not medical advice, and nothing here is a medical device.</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/ecg-data.js"></script>
+<script src="ecg.js"></script>
+</body>
+</html>
