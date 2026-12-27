@@ -114,6 +114,9 @@ th{width:34%;padding-right:20px;font-weight:600}
 .contact :focus-visible{outline-color:#fff}
 .contact .button{background:#fff;color:var(--pen);border-color:#fff}
 .contact .button:hover{background:var(--paper);border-color:var(--paper)}
+.reach{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:26px}
+.address{font-size:clamp(16px,5.1vw,32px);font-stretch:108%;font-weight:600;line-height:1.2;user-select:all;overflow-wrap:anywhere}
+.copy{min-width:9.5em}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px;margin-top:clamp(44px,5vw,72px);font-size:15px}
 .foot ul{display:flex;flex-wrap:wrap;gap:6px 24px;list-style:none;margin:0;padding:0}
 .foot p{margin:0}
